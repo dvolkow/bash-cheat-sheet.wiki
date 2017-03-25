@@ -10,7 +10,7 @@
 
  ``` echo 'alias command="very-long-command"' >> ~/.bashrc  ```
 
-Таким образом alias пропишется в конфигурационном файле и будет устанавливаться после каждой загрузки.[Cписок полезных алиасов](https://github.com/dvolkow/bash-cheat-sheet/wiki/Aliases).
+Таким образом alias пропишется в конфигурационном файле и будет устанавливаться после каждой загрузки. [Cписок полезных алиасов](https://github.com/dvolkow/bash-cheat-sheet/wiki/Aliases).
 
 ## Отвязка от терминала
 
