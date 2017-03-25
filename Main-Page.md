@@ -28,6 +28,13 @@
 
 ```setsid PROGRAMM```
 
+## Форматы утилиты _time_
+
+Часто я использую
+```-f "\n===Stats:=== \nTotal %E \nUser %U c \nSys %S c\nUse max: %M kb \nReads %I \nWrites %O" ```
+
+Подробнее [тут](http://linuxdoc.ru/time.html).
+
 # SSH
 
 ## Проброс X-сервера
