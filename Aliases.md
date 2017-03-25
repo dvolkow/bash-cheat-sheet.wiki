@@ -11,3 +11,7 @@
 Оказывается, нельзя просто так дописать флаги к ```time``` в консоли (например, -f СТРОКА_ФОРМАТА_ВЫВОДА). На эту тему, напр. см. [link_to_problem](https://superuser.com/questions/112353/how-can-i-give-arguments-to-time-command-ubuntu). Решение:
 
 ```time="/usr/bin/time"```
+
+Чтобы не вводить полюбившийся формат для вывода статистики, можно прописать алиас и для этого:
+
+```timef="/usr/bin/time -f \"\n===Stats:=== \nTotal %E \nUser %U c \nSys %S c\nUse max: %M kb \nReads %I \nWrites %O\" "```
